@@ -1,0 +1,10 @@
+.post {
+  transition: 0.3s ease-in-out;
+  width: 100%;
+  height: 100%;
+}
+.post:hover {
+  background-color: #ff9900 !important;
+  color: #fff !important;
+  transform: scale(1.04);
+}

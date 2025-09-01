@@ -1,0 +1,22 @@
+.nav {
+  margin: auto;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem !important;
+  backdrop-filter: blur(3px);
+  z-index: 2000 !important;
+}
+.link {
+  transition: 0.3s ease-in-out;
+  font-size: 1.5rem;
+}
+.link:hover {
+  background-color: #ff9900 !important;
+  color: #fff !important;
+  transform: scale(1.1);
+}

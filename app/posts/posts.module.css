@@ -1,0 +1,13 @@
+.container {
+  /* margin-top: 8rem !important; */
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  transition: 0.4s ease-in-out;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+.mainContainer{
+  margin-top: 8rem !important;
+  gap: 2rem;
+}
+

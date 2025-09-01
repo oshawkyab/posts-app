@@ -1,0 +1,21 @@
+body{
+  /* min-height: 100vh; */
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+a{
+  text-decoration: none !important;
+}
+.post {
+  transition: 0.3s ease-in-out;
+  width: 100%;
+  height: 100%;
+}
+.post:hover {
+  background-color: #ff9900 !important;
+  color: #fff !important;
+  transform: scale(1.04);
+}
